@@ -6,7 +6,6 @@ override MIZUKI_DIR  := $(abspath $(MIZUKI_DIR))
 override CONTENT_DIR := $(abspath $(CONTENT_DIR))
 
 MIZUKI_NAME := $(notdir $(MIZUKI_DIR))
-PATCH_FILE  := $(CONTENT_DIR)/diff.patch
 
 .PHONY: all setup install sync build preview clean help
 
@@ -58,12 +57,6 @@ sync:
 		--exclude=$(MIZUKI_NAME) \
 		--exclude=Makefile \
 		--exclude=node_modules
-	@if [ -f "$(PATCH_FILE)" ]; then \
-		echo "Applying patch: $(PATCH_FILE)"; \
-		cd "$(MIZUKI_DIR)" && git apply "$(PATCH_FILE)"; \
-	else \
-		echo "WARN: patch not found at $(PATCH_FILE), skipping."; \
-	fi
 
 build: sync
 	cd "$(MIZUKI_DIR)" && pnpm build
