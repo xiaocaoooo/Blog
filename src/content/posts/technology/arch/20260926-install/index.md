@@ -180,9 +180,9 @@ mkfs.ext4 /dev/sda1
 root@archiso ~ # lsblk
 NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 loop0    7:0    0 999.4M  1 loop /run/archiso/airootfs
-sda      8:0    0 238.5G  0 disk 
-└─sda1   8:1    0 238.5G  0 part 
-sr0     11:0    1 622.8M  0 rom  
+sda      8:0    0 238.5G  0 disk
+└─sda1   8:1    0 238.5G  0 part
+sr0     11:0    1 622.8M  0 rom
 ```
 
 挂载分区：

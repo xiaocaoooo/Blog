@@ -48,7 +48,7 @@ jobs:
       - name: Install Dependencies
         working-directory: mizuki
         run: pnpm install
-      
+
       - name: Sync Content and Build
         run: |
           make -f content/Makefile CONTENT_DIR=content MIZUKI_DIR=mizuki SKIP_SETUP=1 build
