@@ -6,6 +6,7 @@ tags: ["技术"]
 category: 技术
 ---
 
+```bash
 brew install macfuse openssl libusb
 git clone https://github.com/bkerler/mtkclient
 cd mtkclient
@@ -67,4 +68,5 @@ fastboot getvar current-slot
 // 使用 Magisk 修补 boot_a/b.img
 sudo uv run python mtk.py da vbmeta 3 --preloader Loader/Preloader/preloader_ce7_camon_16.bin
 sudo uv run python mtk.py w boot_a/b /Users/xiaocaoooo/M11-Pro-Patcher/boot_a/b.img --preloader Loader/Preloader/preloader_ce7_camon_16.bin
-注：重启前需要拔出数据线
+// 注：重启前需要拔出数据线
+```
